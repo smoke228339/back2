@@ -1,0 +1,32 @@
+{
+  "name": "random-user-dashboard",
+  "version": "1.0.0",
+  "description": "A comprehensive dashboard displaying random user information with country data, exchange rates, and news headlines",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "random-user",
+    "countries-api",
+    "exchange-rates",
+    "news-api",
+    "dashboard"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "."
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Random User Dashboard - Display random user profiles with country information, exchange rates, and news headlines">
+    <meta name="keywords" content="random user, user profile, country information, exchange rates, news headlines">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Random User Dashboard</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👤</text></svg>">
+
+    <link rel="preload" href="/script.js" as="script">
+    <link rel="preload" href="/style.css" as="style">
+</head>
+
+<body>
+    <header role="banner">
+        <h1>Random User Dashboard</h1>
+        <p>Discover random user profiles with comprehensive country data, exchange rates, and latest news</p>
+    </header>
+
+    <main role="main">
+        <button id="loadUser" aria-label="Generate a random user profile with country information">
+            <span>Get Random User</span>
+        </button>
+
+        <section id="userCard" aria-live="polite" aria-label="User profile information">
+        </section>
+    </main>
+
+    <footer role="contentinfo" style="display: none;">
+        <p>&copy; 2025 Random User Dashboard. Built with Express.js</p>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
+
+</html>
